@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animal')">Animals</button>
+</div>
+
+<div class="gallery">
+
+    <img src="Images/download (6).jpg" class="nature" onclick="openLightbox(0)">
+    <img src="Images/download.jpg" class="nature" onclick="openLightbox(1)">
+
+    <img src="Images/download (1).jpg" class="city" onclick="openLightbox(2)">
+    <img src="Images/download (2).jpg" class="city" onclick="openLightbox(3)">
+
+    <img src="Images/images.jpg" class="animal" onclick="openLightbox(4)">
+    <img src="Images/images (1).jpg" class="animal" onclick="openLightbox(5)">
+
+</div>
+
+<!-- Lightbox -->
+
+<div id="lightbox">
+
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+
+    <img id="lightbox-img">
+
+    <button class="next" onclick="changeImage(1)">&#10095;</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
